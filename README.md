@@ -1,19 +1,17 @@
-# Sentimo Analysis – Konkani Sentiment Analysis App
+# Sentimo Analysis – English Sentiment Analysis App
 
-**Sentimo Analysis** is an Android application developed to analyze the sentiment of Konkani text. It uses machine learning and natural language processing techniques to classify text into three sentiment categories: **Positive, Negative, and Neutral**.
-
-The project aims to make sentiment analysis accessible for the Konkani language and help users understand the emotional tone of written text.
+**Sentimo Analysis** is an Android application that analyzes English text and classifies its sentiment into three categories: **Positive, Negative, and Neutral**. The application uses a TensorFlow Lite machine learning model to generate sentiment predictions from user-provided text.
 
 ## Features
 
-- **Konkani Sentiment Analysis:** Analyze Konkani text and predict its sentiment.
-- **Three Sentiment Categories:** Classify text as Positive, Negative, or Neutral.
+- **English Sentiment Analysis:** Analyze English text and predict its sentiment.
+- **Three Sentiment Categories:** Classifies input as Positive, Negative, or Neutral.
 - **Machine Learning Integration:** Uses a TensorFlow Lite model for sentiment prediction.
 - **User Authentication:** Supports email/password registration and login.
 - **Google Sign-In:** Allows users to authenticate using their Google accounts.
 - **Search History:** Keeps a record of previously analyzed text.
-- **User Profile:** Provides a profile section for the signed-in user.
-- **User-Friendly Interface:** Offers a simple Android interface.
+- **User Profile:** Provides profile and account options.
+- **Android Interface:** Simple interface for entering text and viewing results.
 
 ## Technologies Used
 
@@ -22,7 +20,7 @@ The project aims to make sentiment analysis accessible for the Konkani language 
 | Java | Android application development |
 | XML | User interface design |
 | Android Studio | Development environment |
-| TensorFlow Lite | Machine learning model inference |
+| TensorFlow Lite | On-device machine learning inference |
 | Firebase Authentication | User registration and login |
 | Google Sign-In | Google account authentication |
 | SharedPreferences | Local search history storage |
@@ -30,12 +28,12 @@ The project aims to make sentiment analysis accessible for the Konkani language 
 
 ## How It Works
 
-1. **User Input:** The user enters text in Konkani.
-2. **Text Preprocessing:** The input is prepared for the sentiment analysis model.
-3. **Model Processing:** The processed text is passed to the TensorFlow Lite model.
-4. **Sentiment Classification:** The model predicts the sentiment category.
+1. **User Input:** The user enters English text in the application.
+2. **Text Preprocessing:** The input is converted into tokens using the model's word-index vocabulary. The input is padded to the model's expected length.
+3. **Model Processing:** The tokenized text is passed to the TensorFlow Lite model.
+4. **Sentiment Classification:** The model produces scores for three sentiment classes.
 5. **Result Display:** The application displays the predicted sentiment.
-6. **History Storage:** The analyzed text and result can be viewed in the history section.
+6. **History:** Previously analyzed text can be accessed through the history section.
 
 ### Sentiment Categories
 
@@ -45,15 +43,15 @@ The project aims to make sentiment analysis accessible for the Konkani language 
 
 ## Application Modules
 
-- **Login & Registration:** User authentication using Firebase Authentication.
+- **Login & Registration:** User authentication using Firebase Authentication and Google Sign-In.
 - **Home:** Provides the interface for entering text for sentiment analysis.
 - **Search Results:** Displays the submitted text and its predicted sentiment.
-- **History:** Displays previously analyzed text and sentiment results.
-- **Profile:** Provides access to user profile information.
+- **History:** Displays previously analyzed text.
+- **Profile:** Provides access to user profile and account options.
 
-## Entity Relationship Diagram (ER Diagram)
+## Entity Relationship Diagram
 
-The diagram below represents the main entities and relationships in Sentimo Analysis. It is written directly in Mermaid, so the diagram is embedded in this README and does not require a separate image file.
+The following Mermaid diagram represents the main entities and relationships in the application. It is embedded directly in this README, so no separate diagram image is required.
 
 ```mermaid
 flowchart TB
@@ -109,32 +107,35 @@ flowchart TB
 
 ## Machine Learning Model
 
-The application uses a TensorFlow Lite model for sentiment prediction.
+The Android application loads a TensorFlow Lite model from its assets and uses a word-index JSON file to convert input words into numeric tokens.
 
-- **Model format:** TensorFlow Lite (`.tflite`)
-- **Sentiment classes:** Positive, Negative, and Neutral
+- **Model file:** `sentiment_model.tflite`
+- **Vocabulary file:** `word_index.json`
+- **Maximum input length in the app:** 100 tokens
+- **Output classes:** Negative, Positive, and Neutral
 
-The model is integrated into the Android application to perform sentiment prediction.
+The model is run within the Android application using TensorFlow Lite.
 
 ## Authentication & Data Storage
 
-- **Firebase Authentication** is used for user registration and login.
-- **Google Sign-In** provides an alternative sign-in method.
-- **SharedPreferences** is used to store search history locally on the device.
+- **Firebase Authentication** handles user registration and login.
+- **Google Sign-In** provides an alternative authentication method.
+- **SharedPreferences** is used by the application to store search history locally on the device.
 
 ## Future Improvements
 
-- Improve sentiment prediction accuracy for Konkani text.
-- Expand the Konkani vocabulary and training dataset.
-- Support additional Konkani dialects and writing variations.
+- Improve sentiment prediction accuracy.
+- Expand and improve the English training dataset.
 - Improve text preprocessing and handling of unknown words.
-- Introduce sentiment statistics and visualizations.
+- Add sentiment statistics and visualizations.
+- Enhance the search history experience.
 
 ## Project Information
 
 - **Project Name:** Sentimo Analysis
 - **Platform:** Android
 - **Language:** Java
+- **Sentiment Analysis Language:** English
 - **Domain:** Machine Learning, Natural Language Processing, and Mobile Application Development
 
 ---
