@@ -111,7 +111,6 @@ The Android application loads a TensorFlow Lite model from its assets and uses a
 
 - **Model file:** `sentiment_model.tflite`
 - **Vocabulary file:** `word_index.json`
-- **Maximum input length in the app:** 100 tokens
 - **Output classes:** Negative, Positive, and Neutral
 
 The model is run within the Android application using TensorFlow Lite.
