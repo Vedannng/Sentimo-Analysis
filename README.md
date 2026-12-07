@@ -4,7 +4,7 @@
 
 The project aims to make sentiment analysis accessible for the Konkani language and help users understand the emotional tone of written text.
 
-## ✨ Features
+## Features
 
 - **Konkani Sentiment Analysis:** Analyze Konkani text and predict its sentiment.
 - **Three Sentiment Categories:** Classify text as Positive, Negative, or Neutral.
@@ -15,7 +15,7 @@ The project aims to make sentiment analysis accessible for the Konkani language 
 - **User Profile:** Provides a profile section for the signed-in user.
 - **User-Friendly Interface:** Offers a simple Android interface.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -28,7 +28,7 @@ The project aims to make sentiment analysis accessible for the Konkani language 
 | SharedPreferences | Local search history storage |
 | Gradle | Build and dependency management |
 
-## 🧠 How It Works
+## How It Works
 
 1. **User Input:** The user enters text in Konkani.
 2. **Text Preprocessing:** The input is prepared for the sentiment analysis model.
@@ -39,11 +39,11 @@ The project aims to make sentiment analysis accessible for the Konkani language 
 
 ### Sentiment Categories
 
-- 😀 **Positive** – Text expressing positive emotions or opinions.
-- 😞 **Negative** – Text expressing negative emotions or opinions.
-- 😐 **Neutral** – Text that is neither clearly positive nor negative.
+- **Positive** – Text expressing positive emotions or opinions.
+- **Negative** – Text expressing negative emotions or opinions.
+- **Neutral** – Text that is neither clearly positive nor negative.
 
-## 📱 Application Modules
+## Application Modules
 
 - **Login & Registration:** User authentication using Firebase Authentication.
 - **Home:** Provides the interface for entering text for sentiment analysis.
@@ -51,7 +51,7 @@ The project aims to make sentiment analysis accessible for the Konkani language 
 - **History:** Displays previously analyzed text and sentiment results.
 - **Profile:** Provides access to user profile information.
 
-## 📊 Entity Relationship Diagram (ER Diagram)
+## Entity Relationship Diagram (ER Diagram)
 
 The diagram below represents the main entities and relationships in Sentimo Analysis. It is written directly in Mermaid, so the diagram is embedded in this README and does not require a separate image file.
 
@@ -107,7 +107,7 @@ flowchart TB
     SR --- NEU
 ```
 
-## 📦 Machine Learning Model
+## Machine Learning Model
 
 The application uses a TensorFlow Lite model for sentiment prediction.
 
@@ -116,13 +116,13 @@ The application uses a TensorFlow Lite model for sentiment prediction.
 
 The model is integrated into the Android application to perform sentiment prediction.
 
-## 🔐 Authentication & Data Storage
+## Authentication & Data Storage
 
 - **Firebase Authentication** is used for user registration and login.
 - **Google Sign-In** provides an alternative sign-in method.
 - **SharedPreferences** is used to store search history locally on the device.
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - Improve sentiment prediction accuracy for Konkani text.
 - Expand the Konkani vocabulary and training dataset.
@@ -130,7 +130,7 @@ The model is integrated into the Android application to perform sentiment predic
 - Improve text preprocessing and handling of unknown words.
 - Introduce sentiment statistics and visualizations.
 
-## 👨‍💻 Project Information
+## Project Information
 
 - **Project Name:** Sentimo Analysis
 - **Platform:** Android
@@ -139,4 +139,4 @@ The model is integrated into the Android application to perform sentiment predic
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+If you find this project interesting, consider giving the repository a star!
